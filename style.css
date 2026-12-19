@@ -197,3 +197,17 @@ figcaption {
     transform: translateY(150px);
     transition: 0.4s ease;
 }
+
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    height: 210px;
+    width: 220px;
+    padding-left: 32px;
+    padding-right: 30px;
+}
+
+#right-drawer:hover {
+    transform: translateX(190px);
+    transition: 0.4s ease;
+}
